@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Salão Parceiro | Lei 13.352/16 - Orientação, Calculadora e Contratos</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#fdf8f6',
+                            100: '#f2e8e5',
+                            500: '#b8860b',
+                            600: '#996515',
+                            700: '#7a5211',
+                            900: '#1a1a1a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- HEADER / NAVBAR -->
+    <header class="sticky top-0 z-50 bg-slate-900/95 backdrop-blur border-b border-slate-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 rounded-lg bg-gradient-to-tr from-brand-600 to-amber-500 flex items-center justify-center shadow-lg">
+                    <i class="fa-solid fa-scale-balanced text-white text-lg"></i>
+                </div>
+                <div>
+                    <span class="text-xl font-bold tracking-tight text-white block">Salão<span class="text-amber-500">Parceiro</span>.com</span>
+                    <span class="text-xs text-slate-400">Assessoria Contábil & Lei 13.352/2016</span>
+                </div>
+            </div>
+            <nav class="hidden md:flex items-center space-x-6 text-sm font-medium">
+                <a href="#inicio" class="hover:text-amber-500 transition-colors">Início</a>
+                <a href="#pilares" class="hover:text-amber-500 transition-colors">A Lei</a>
+                <a href="#simulador" class="hover:text-amber-500 transition-colors">Calculadora</a>
+                <a href="#gerador" class="hover:text-amber-500 transition-colors">Preencher Minuta</a>
+                <a href="#assinantes" class="text-amber-400 font-semibold hover:text-amber-300 transition-colors"><i class="fa-solid fa-crown mr-1"></i> Kit Assinante</a>
+            </nav>
+            <div class="flex items-center space-x-3">
+                <!-- TROQUE O NÚMERO 5511999999999 PELO SEU WHATSAPP COM DDD -->
+                <a href="https://wa.me/5511973897001?text=Ol%C3%A1!%20Gostaria%20de%20uma%20consulta%20online%20sobre%20a%20Lei%20do%20Sal%C3%A3o%20Parceiro." target="_blank" class="hidden sm:inline-flex items-center space-x-2 bg-emerald-600 hover:bg-emerald-500 text-white font-medium px-4 py-2.5 rounded-xl shadow transition-all text-sm">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Consulta Online</span>
+                </a>
+                <a href="#assinantes" class="bg-gradient-to-r from-amber-600 to-brand-600 hover:from-amber-500 hover:to-brand-500 text-white font-medium px-4 py-2.5 rounded-xl shadow-lg transition-all text-sm">
+                    Assinar Kit
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="relative bg-gradient-to-b from-slate-900 via-slate-900 to-slate-800 text-white py-20 lg:py-28 overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#b8860b_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <div class="inline-flex items-center space-x-2 bg-amber-500/10 border border-amber-500/30 px-4 py-1.5 rounded-full text-amber-400 text-xs font-semibold mb-6 uppercase tracking-wider">
+                <i class="fa-solid fa-shield-halved"></i> Contabilidade Especializada para Salões de Beleza
+            </div>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight max-w-4xl mx-auto leading-tight">
+                Domine a <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-amber-200">Lei do Salão Parceiro</span> sem Passivos Trabalhistas
+            </h1>
+            <p class="mt-6 text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto font-normal">
+                Cálculos de partilha (Split), minutas prontas para preenchimento automático e consultoria contábil online direto pelo WhatsApp.
+            </p>
+            <div class="mt-10 flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#gerador" class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-8 py-4 rounded-xl shadow-xl transition-all flex items-center justify-center space-x-2">
+                    <i class="fa-solid fa-file-pen"></i>
+                    <span>Preencher Minuta Online</span>
+                </a>
+                <!-- TROQUE O NÚMERO 5511999999999 PELO SEU WHATSAPP COM DDD -->
+                <a href="https://wa.me/5511973897001?text=Ol%C3%A1!%20Quero%20agendar%20uma%20consulta%20online%20para%20meu%20sal%C3%A3o%20de%20beleza." target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-8 py-4 rounded-xl shadow-xl transition-all flex items-center justify-center space-x-2">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>Consulta Online via WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PILARES DA LEI -->
+    <section id="pilares" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold tracking-tight text-slate-900">Como Funciona a Lei nº 13.352/2016?</h2>
+                <p class="mt-4 text-lg text-slate-600">Regulamentação segura entre salões de beleza e profissionais parceiros (cabeleireiros, manicures, esteticistas, barbeiros).</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-slate-50 border border-slate-200 p-8 rounded-2xl shadow-sm">
+                    <div class="w-12 h-12 bg-amber-100 text-amber-700 rounded-xl flex items-center justify-center text-xl font-bold mb-6">
+                        <i class="fa-solid fa-handshake"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Parceria Comercial</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        O contrato escrito formaliza a cessão de espaço e infraestrutura, afastando o vínculo CLT e garantindo autonomia técnica ao profissional.
+                    </p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-8 rounded-2xl shadow-sm">
+                    <div class="w-12 h-12 bg-amber-100 text-amber-700 rounded-xl flex items-center justify-center text-xl font-bold mb-6">
+                        <i class="fa-solid fa-calculator"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Cota-Parte & Split</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        O faturamento é dividido: o salão retém sua cota (aluguel e suporte) e repassa a cota do profissional mediante nota fiscal transparente.
+                    </p>
+                </div>
+                <div class="bg-slate-50 border border-slate-200 p-8 rounded-2xl shadow-sm">
+                    <div class="w-12 h-12 bg-amber-100 text-amber-700 rounded-xl flex items-center justify-center text-xl font-bold mb-6">
+                        <i class="fa-solid fa-file-shield"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Economia Tributária</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Exclusão dos valores repassados ao parceiro da base de cálculo de impostos do salão no Simples Nacional, evitando a bitributação.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIMULADOR DE SPLIT -->
+    <section id="simulador" class="py-20 bg-slate-100 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-block bg-brand-500/10 text-brand-700 font-semibold text-xs px-3 py-1 rounded-full uppercase tracking-wider mb-3">Simulador Interativo</div>
+                <h2 class="text-3xl font-bold tracking-tight text-slate-900">Calculadora de Repasse e Carga Tributária</h2>
+                <p class="mt-4 text-slate-600">Simule o faturamento mensal e veja a divisão exata entre o Salão-Parceiro e o Profissional-Parceiro.</p>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-xl border border-slate-200 max-w-4xl mx-auto p-6 sm:p-10">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-2">Faturamento Bruto Mensal do Atendimento (R$)</label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-slate-500 font-semibold">R$</span>
+                            <input type="number" id="faturamentoTotal" value="10000" class="w-full pl-10 pr-4 py-3 bg-slate-50 border border-slate-300 rounded-xl focus:ring-2 focus:ring-amber-500 focus:outline-none font-semibold text-slate-900" oninput="calcularSplit()">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-2">Percentual do Profissional-Parceiro (%)</label>
+                        <div class="relative">
+                            <input type="number" id="percentualProfissional" value="60" min="0" max="100" class="w-full pl-4 pr-12 py-3 bg-slate-50 border border-slate-300 rounded-xl focus:ring-2 focus:ring-amber-500 focus:outline-none font-semibold text-slate-900" oninput="calcularSplit()">
+                            <span class="absolute inset-y-0 right-0 pr-4 flex items-center text-slate-500 font-semibold">%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900 text-white p-6 sm:p-8 rounded-2xl grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
+                    <div class="border-b sm:border-b-0 sm:border-r border-slate-800 pb-4 sm:pb-0">
+                        <span class="text-xs text-slate-400 uppercase tracking-wider block mb-1">Repasse ao Profissional</span>
+                        <span id="resRepasse" class="text-2xl sm:text-3xl font-extrabold text-amber-400">R$ 6.000,00</span>
+                        <span class="text-xs text-slate-400 block mt-1">Livre de encargos CLT</span>
+                    </div>
+                    <div class="border-b sm:border-b-0 sm:border-r border-slate-800 pb-4 sm:pb-0">
+                        <span class="text-xs text-slate-400 uppercase tracking-wider block mb-1">Cota-Parte do Salão</span>
+                        <span id="resSalao" class="text-2xl sm:text-3xl font-extrabold text-white">R$ 4.000,00</span>
+                        <span class="text-xs text-slate-400 block mt-1">Base tributável do salão</span>
+                    </div>
+                    <div>
+                        <span class="text-xs text-slate-400 uppercase tracking-wider block mb-1">Economia s/ Tributos</span>
+                        <span class="text-2xl sm:text-3xl font-extrabold text-emerald-400">Aprox. 30%</span>
+                        <span class="text-xs text-slate-400 block mt-1">Evita bitributação</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GERADOR DE MINUTA PRONTA PARA PREENCHIMENTO -->
+    <section id="gerador" class="py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <div class="inline-block bg-amber-100 text-amber-800 font-semibold text-xs px-3 py-1 rounded-full uppercase tracking-wider mb-3">Prévia Interativa</div>
+                <h2 class="text-3xl font-bold tracking-tight text-slate-900">Preenchimento Automático de Contrato</h2>
+                <p class="mt-4 text-slate-600">Preencha os campos abaixo para visualizar a minuta adaptada instantaneamente. Assinantes têm acesso aos arquivos completos em Word e Excel.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200">
+                <!-- Formulário de Preenchimento -->
+                <div class="space-y-4">
+                    <h3 class="font-bold text-slate-900 text-lg border-b border-slate-200 pb-2">1. Dados das Partes</h3>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 uppercase mb-1">Nome / Razão Social do Salão</label>
+                        <input type="text" id="inputSalao" placeholder="Ex: Studio Beleza & Arte Ltda" class="w-full px-4 py-2.5 bg-white border border-slate-300 rounded-xl text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none" oninput="atualizarContrato()">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 uppercase mb-1">CNPJ do Salão</label>
+                        <input type="text" id="inputCnpj" placeholder="Ex: 00.000.000/0001-00" class="w-full px-4 py-2.5 bg-white border border-slate-300 rounded-xl text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none" oninput="atualizarContrato()">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 uppercase mb-1">Nome Completo do Profissional-Parceiro</label>
+                        <input type="text" id="inputProfissional" placeholder="Ex: Maria da Silva" class="w-full px-4 py-2.5 bg-white border border-slate-300 rounded-xl text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none" oninput="atualizarContrato()">
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 uppercase mb-1">Função / Especialidade</label>
+                            <input type="text" id="inputFuncao" placeholder="Ex: Cabeleireira" class="w-full px-4 py-2.5 bg-white border border-slate-300 rounded-xl text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none" oninput="atualizarContrato()">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 uppercase mb-1">Cota do Profissional (%)</label>
+                            <input type="number" id="inputCota" value="60" class="w-full px-4 py-2.5 bg-white border border-slate-300 rounded-xl text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none" oninput="atualizarContrato()">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visualização da Minuta -->
+                <div class="flex flex-col justify-between bg-white p-6 rounded-xl border border-slate-300 shadow-inner">
+                    <div>
+                        <div class="flex items-center justify-between border-b border-slate-200 pb-2 mb-4">
+                            <span class="text-xs font-bold text-slate-500 uppercase">Prévia do Instrumento Contratual</span>
+                            <button onclick="copiarContrato()" class="text-xs bg-amber-100 hover:bg-amber-200 text-amber-800 font-semibold px-3 py-1 rounded-lg transition-colors">
+                                <i class="fa-regular fa-copy mr-1"></i> Copiar Texto
+                            </button>
+                        </div>
+                        <div id="previewContrato" class="text-xs text-slate-700 space-y-3 leading-relaxed font-serif max-h-72 overflow-y-auto pr-2">
+                            <p class="font-bold text-center text-slate-900">CONTRATO DE PARCERIA COMERCIAL EM SALÃO DE BELEZA (LEI 13.352/2016)</p>
+                            <p><strong>SALÃO-PARCEIRO:</strong> <span id="outSalao" class="bg-amber-100 px-1 font-semibold">[Nome do Salão]</span>, inscrito no CNPJ sob o nº <span id="outCnpj" class="bg-amber-100 px-1 font-semibold">[00.000.000/0001-00]</span>.</p>
+                            <p><strong>PROFISSIONAL-PARCEIRO:</strong> <span id="outProfissional" class="bg-amber-100 px-1 font-semibold">[Nome do Profissional]</span>, atuando na especialidade de <span id="outFuncao" class="bg-amber-100 px-1 font-semibold">[Especialidade]</span>.</p>
+                            <p><strong>CLÁUSULA DA PARTILHA:</strong> Pelos serviços prestados, o PROFISSIONAL-PARCEIRO fará jus à cota-parte de <span id="outCotaProf" class="bg-amber-100 px-1 font-semibold">60%</span> sobre a receita bruta dos atendimentos por ele realizados, cabendo ao SALÃO-PARCEIRO a retenção de <span id="outCotaSalao" class="bg-amber-100 px-1 font-semibold">40%</span> a título de aluguel de bens móveis, infraestrutura e gestão administrativa.</p>
+                            <p class="italic text-slate-500">* Para obter o documento completo com todas as cláusulas de rescisão, homologação sindical, biossegurança e testemunhas, acesse o Kit Completo abaixo.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ÁREA DE ASSINANTES / KIT EXCLUSIVO -->
+    <section id="assinantes" class="py-20 bg-slate-900 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="bg-amber-500/20 text-amber-400 font-semibold text-xs px-3 py-1 rounded-full uppercase tracking-wider mb-3 inline-block">Área Exclusiva de Assinantes</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Kit Completo: Minutas Prontas para Preenchimento + Planilhas</h2>
+                <p class="mt-4 text-slate-300">Receba acesso imediato aos arquivos editáveis em Word e Excel prontos para preencher os dados do seu salão e imprimir.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <div class="bg-slate-800 border border-slate-700 p-8 rounded-2xl">
+                    <div class="w-12 h-12 bg-amber-500/20 text-amber-400 rounded-xl flex items-center justify-center text-xl font-bold mb-6">
+                        <i class="fa-solid fa-file-word"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Contratos Prontos (.DOCX)</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Minutas completas com campos destacados para preenchimento rápido, incluindo cláusulas de exclusividade, biossegurança e homologação.
+                    </p>
+                </div>
+
+                <div class="bg-slate-800 border border-slate-700 p-8 rounded-2xl">
+                    <div class="w-12 h-12 bg-amber-500/20 text-amber-400 rounded-xl flex items-center justify-center text-xl font-bold mb-6">
+                        <i class="fa-solid fa-file-excel"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Planilha de Rateio & Recibos</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Planilha automatizada em Excel que calcula os repasses semanais/mensais e gera automaticamente o recibo de acerto de contas para assinatura.
+                    </p>
+                </div>
+
+                <div class="bg-slate-800 border border-slate-700 p-8 rounded-2xl">
+                    <div class="w-12 h-12 bg-amber-500/20 text-amber-400 rounded-xl flex items-center justify-center text-xl font-bold mb-6">
+                        <i class="fa-solid fa-folder-open"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Termo de Distrato e Avisos</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Modelos prontos para preenchimento de aviso prévio (30 dias), termo de encerramento amigável sem passivos e regimento interno.
+                    </p>
+                </div>
+            </div>
+
+            <!-- BOX DE ASSINATURA + CONSULTORIA WHATSAPP -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <!-- Card Assinatura -->
+                <div class="bg-gradient-to-br from-amber-600 to-brand-700 rounded-2xl p-8 text-center shadow-2xl flex flex-col justify-between">
+                    <div>
+                        <span class="bg-slate-900/30 text-white text-xs font-bold px-3 py-1 rounded-full uppercase">Acesso Imediato</span>
+                        <h3 class="text-2xl font-bold text-white mt-4 mb-2">Assinar Kit de Documentos</h3>
+                        <p class="text-amber-100 text-sm mb-6">Baixe todas as minutas prontas para preenchimento, planilhas de cálculo e atualizações fiscais.</p>
+                    </div>
+                    <!-- SUBSTITUA PELO SEU LINK DA KIWIFY OU HOTMART -->
+                    <a href="https://pay.hotmart.com.br/SEU-LINK-DE-CHECKOUT" target="_blank" class="bg-slate-900 hover:bg-slate-950 text-white font-bold px-6 py-4 rounded-xl shadow-xl transition-all flex items-center justify-center space-x-2">
+                        <i class="fa-solid fa-lock-open text-amber-400"></i>
+                        <span>Assinar Agora (R$ 49,90/mês)</span>
+                    </a>
+                </div>
+
+                <!-- Card Consulta WhatsApp -->
+                <div class="bg-slate-800 border border-slate-700 rounded-2xl p-8 text-center shadow-2xl flex flex-col justify-between">
+                    <div>
+                        <span class="bg-emerald-500/20 text-emerald-400 text-xs font-bold px-3 py-1 rounded-full uppercase">Atendimento Personalizado</span>
+                        <h3 class="text-2xl font-bold text-white mt-4 mb-2">Consulta Online com Contador</h3>
+                        <p class="text-slate-300 text-sm mb-6">Precisa regularizar seu salão, abrir CNPJ ou tirar dúvidas sobre emissão de notas fiscais de split? Fale diretamente comigo.</p>
+                    </div>
+                    <!-- TROQUE O NÚMERO 5511999999999 PELO SEU WHATSAPP COM DDD -->
+                    <a href="https://wa.me/5511973897001?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20cont%C3%A1bil%20online%20sobre%20a%20Lei%20do%20Sal%C3%A3o%20Parceiro." target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-6 py-4 rounded-xl shadow-xl transition-all flex items-center justify-center space-x-2">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span>Iniciar Consulta no WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOTÃO FLUTUANTE WHATSAPP -->
+    <!-- TROQUE O NÚMERO 5511999999999 PELO SEU WHATSAPP COM DDD -->
+    <a href="https://wa.me/5511973897001?text=Ol%C3%A1!%20Vim%20pelo%20site%20Sal%C3%A3o%20Parceiro%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o." target="_blank" title="Falar no WhatsApp" class="fixed bottom-6 right-6 z-50 bg-emerald-500 hover:bg-emerald-600 text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center text-3xl transition-transform hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 text-slate-500 py-12 border-t border-slate-800 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div>
+                <span class="text-white font-bold">SalãoParceiro.com</span> &copy; 2026 — Todos os direitos reservados.
+            </div>
+            <div>
+                Assessoria Contábil Especializada na Lei 13.352/2016.
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS INTERATIVOS -->
+    <script>
+        function calcularSplit() {
+            const faturamento = parseFloat(document.getElementById('faturamentoTotal').value) || 0;
+            const percentual = parseFloat(document.getElementById('percentualProfissional').value) || 0;
+
+            const repasse = (faturamento * percentual) / 100;
+            const salao = faturamento - repasse;
+
+            document.getElementById('resRepasse').innerText = repasse.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+            document.getElementById('resSalao').innerText = salao.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+        }
+
+        function atualizarContrato() {
+            const salao = document.getElementById('inputSalao').value || '[Nome do Salão]';
+            const cnpj = document.getElementById('inputCnpj').value || '[00.000.000/0001-00]';
+            const prof = document.getElementById('inputProfissional').value || '[Nome do Profissional]';
+            const funcao = document.getElementById('inputFuncao').value || '[Especialidade]';
+            const cotaProf = parseFloat(document.getElementById('inputCota').value) || 0;
+            const cotaSalao = 100 - cotaProf;
+
+            document.getElementById('outSalao').innerText = salao;
+            document.getElementById('outCnpj').innerText = cnpj;
+            document.getElementById('outProfissional').innerText = prof;
+            document.getElementById('outFuncao').innerText = funcao;
+            document.getElementById('outCotaProf').innerText = cotaProf + '%';
+            document.getElementById('outCotaSalao').innerText = cotaSalao + '%';
+        }
+
+        function copiarContrato() {
+            const texto = document.getElementById('previewContrato').innerText;
+            navigator.clipboard.writeText(texto).then(() => {
+                alert('Prévia do contrato copiada para a área de transferência!');
+            });
+        }
+
+        window.onload = function() {
+            calcularSplit();
+            atualizarContrato();
+        };
+    </script>
+</body>
+</html>
